@@ -1,0 +1,4 @@
+{
+  "accounts": "id,months,tickets,inactive_days,monthly_fee,annual\nC11,3,5,12,79,0\nC30,22,0,3,50,1\nC41,13,4,9,100,0",
+  "training": ""
+}

@@ -1,0 +1,11 @@
+**
+!requirements.txt
+!server.py
+!extract.py
+!catalog.py
+!projects
+!projects/*.py
+!web
+!web/*
+**/__pycache__/
+!backup.py
